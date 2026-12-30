@@ -1,0 +1,20 @@
+diff --git a/msm8974-common/msm8974-common-vendor.mk b/msm8974-common/msm8974-common-vendor.mk
+index adf5789..2c15e01 100644
+--- a/msm8974-common/msm8974-common-vendor.mk
++++ b/msm8974-common/msm8974-common-vendor.mk
+@@ -24,7 +24,6 @@ PRODUCT_COPY_FILES += \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libC2D2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libC2D2.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libc2d30-a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d30-a3xx.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libCB.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCB.so \
+-    vendor/samsung/msm8974-common/proprietary/vendor/lib/libcutils-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcutils-v29.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libdrmdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrmdiag.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libdrmfs.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrmfs.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libdrmtime.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrmtime.so \
+@@ -42,7 +41,6 @@ PRODUCT_COPY_FILES += \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libOmxQcelp13Dec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOmxQcelp13Dec.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libOmxWmaDec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOmxWmaDec.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
+-    vendor/samsung/msm8974-common/proprietary/vendor/lib/libprotobuf-cpp-lite-v29.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-lite-v29.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/libQSEEComAPI.so:$(TARGET_COPY_OUT_VENDOR)/lib/libQSEEComAPI.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/librpmb.so:$(TARGET_COPY_OUT_VENDOR)/lib/librpmb.so \
+     vendor/samsung/msm8974-common/proprietary/vendor/lib/librs_adreno_sha1.so:$(TARGET_COPY_OUT_VENDOR)/lib/librs_adreno_sha1.so \
