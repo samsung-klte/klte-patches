@@ -2,17 +2,17 @@
 <manifest>
   <!-- Samsung Galaxy S5 (klte) device & kernel trees (LineageOS 24.0 / Android 17) -->
   <project path="device/samsung/klte"
-           name="izxvew/device_samsung_klte"
+           name="samsung-klte/device_samsung_klte"
            remote="github" revision="lineage-24.0" />
   <project path="device/samsung/msm8974-common"
-           name="izxvew/device_samsung_msm8974-common"
+           name="samsung-klte/device_samsung_msm8974-common"
            remote="github" revision="lineage-24.0" />
   <project path="kernel/samsung/msm8974"
-           name="izxvew/kernel_samsung_msm8974"
-           remote="github" revision="lineage-24.0" />
+           name="samsung-klte/tuned-kernel-msm8974"
+           remote="github" revision="new" />
   <project path="vendor/samsung"
-           name="Khalvat-M/vendor_samsung"
-           remote="github" revision="13.0" />
+           name="samsung-klte/vendor_samsung"
+           remote="github" revision="lineage-24.0" />
 
   <!-- MSM8974 CAF HALs, legacy qcom sepolicy & dtbtool (LineageOS-UL) -->
   <project path="hardware/qcom-caf/msm8974/audio"
@@ -39,8 +39,8 @@
            name="LineageOS/android_hardware_sony_timekeep"
            remote="github" revision="lineage-24.0" />
 
-  <!-- GCC 4.9 toolchain for Linux 3.4 kernel -->
-  <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9"
-           name="LineageOS/android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9"
-           remote="github" revision="lineage-19.1" clone-depth="1" />
+  <!-- GCC 16 toolchain for Linux 3.4 kernel -->
+  <project path="prebuilts/gcc/linux-x86/arm/gcc16"
+           name="samsung-klte/arm-unknown-eabihf"
+           remote="github" revision="main" clone-depth="1" />
 </manifest>

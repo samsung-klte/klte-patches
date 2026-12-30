@@ -7,8 +7,8 @@ index 1697d555..377d478d 100644
  endif
  
 +ifeq ($(TARGET_KERNEL_CLANG_COMPILE),false)
-+    KERNEL_TOOLCHAIN_arm := $(BUILD_TOP)/prebuilts/gcc/$(HOST_PREBUILT_TAG)/arm/arm-linux-androideabi-4.9/bin
-+    KERNEL_TOOLCHAIN_PREFIX_arm := arm-linux-androideabi-
++    KERNEL_TOOLCHAIN_arm := $(BUILD_TOP)/prebuilts/gcc/$(HOST_PREBUILT_TAG)/arm/gcc16/bin
++    KERNEL_TOOLCHAIN_PREFIX_arm := arm-unknown-eabihf-
 +    KERNEL_CROSS_COMPILE := CROSS_COMPILE="$(CCACHE_BIN) $(KERNEL_TOOLCHAIN_arm)/$(KERNEL_TOOLCHAIN_PREFIX_arm)"
 +    KERNEL_CLANG_TRIPLE :=
 +    KERNEL_CC := CC="$(CCACHE_BIN) $(KERNEL_TOOLCHAIN_arm)/$(KERNEL_TOOLCHAIN_PREFIX_arm)gcc" LD=$(KERNEL_TOOLCHAIN_arm)/$(KERNEL_TOOLCHAIN_PREFIX_arm)ld
