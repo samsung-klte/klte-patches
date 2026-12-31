@@ -342,58 +342,6 @@ index 7648c2109..66bd8e226 100644
      }
      if (activate_controllers) {
          if (!CgroupMap::GetInstance().ActivateControllers(uid_path)) {
-diff --git a/libsystem/include/system/camera.h b/libsystem/include/system/camera.h
-index 2ca90c395..8fe7a9fae 100644
---- a/libsystem/include/system/camera.h
-+++ b/libsystem/include/system/camera.h
-@@ -88,6 +88,10 @@ enum {
-     // Notify on autofocus start and stop. This is useful in continuous
-     // autofocus - FOCUS_MODE_CONTINUOUS_VIDEO and FOCUS_MODE_CONTINUOUS_PICTURE.
-     CAMERA_MSG_FOCUS_MOVE = 0x0800,       // notifyCallback
-+    CAMERA_MSG_VENDOR_START = 0x1000,
-+    CAMERA_MSG_STATS_DATA = CAMERA_MSG_VENDOR_START,
-+    CAMERA_MSG_META_DATA = 0x2000,
-+    CAMERA_MSG_VENDOR_END = 0x8000,
-     CAMERA_MSG_ALL_MSGS = 0xFFFF
- };
- 
-@@ -189,7 +193,18 @@ enum {
-      * IMPLEMENTATION_DEFINED, then HALv3 devices will use gralloc usage flags
-      * of SW_READ_OFTEN.
-      */
--    CAMERA_CMD_SET_VIDEO_FORMAT = 11
-+    CAMERA_CMD_SET_VIDEO_FORMAT = 11,
-+
-+    CAMERA_CMD_VENDOR_START = 20,
-+    CAMERA_CMD_HISTOGRAM_ON = CAMERA_CMD_VENDOR_START,
-+    CAMERA_CMD_HISTOGRAM_OFF = CAMERA_CMD_VENDOR_START + 1,
-+    CAMERA_CMD_HISTOGRAM_SEND_DATA  = CAMERA_CMD_VENDOR_START + 2,
-+    CAMERA_CMD_LONGSHOT_ON = CAMERA_CMD_VENDOR_START + 3,
-+    CAMERA_CMD_LONGSHOT_OFF = CAMERA_CMD_VENDOR_START + 4,
-+    CAMERA_CMD_STOP_LONGSHOT = CAMERA_CMD_VENDOR_START + 5,
-+    CAMERA_CMD_METADATA_ON = CAMERA_CMD_VENDOR_START + 6,
-+    CAMERA_CMD_METADATA_OFF = CAMERA_CMD_VENDOR_START + 7,
-+    CAMERA_CMD_VENDOR_END = 200,
- };
- 
- /** camera fatal errors */
-@@ -287,6 +302,16 @@ typedef struct camera_face {
- 
- } camera_face_t;
- 
-+/**
-+ * The information of a data type received in a camera frame.
-+ */
-+typedef enum {
-+    /** Data buffer */
-+    CAMERA_FRAME_DATA_BUF = 0x000,
-+    /** File descriptor */
-+    CAMERA_FRAME_DATA_FD = 0x100
-+} camera_frame_data_type_t;
-+
- /**
-  * The metadata of the frame data.
-  */
 diff --git a/rootdir/init.rc b/rootdir/init.rc
 index 56024b939..ffbb79842 100644
 --- a/rootdir/init.rc

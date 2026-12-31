@@ -38,9 +38,13 @@ Full (non-Go) LineageOS 24.0 build manifest and AOSP platform patchset for Samsu
 - **Boot image & DTB**: `dtbToolLineage` is built from source (`system/tools/dtbtool`), `mkbootimg` uses AOSP `system/tools/mkbootimg` patched with `--dt`, and `device/samsung/msm8974-common/mkbootimg.mk` appends `SEANDROIDENFORCE`.
 - **Kernel 3.4**: includes `olddefconfig` alias, Android 17 `AVTAB_XPERMS_NLMSG` handling, `rtnetlink` unknown-attribute tolerance, `DM_VERITY`, `TMPFS_XATTR`, `IKCONFIG_PROC`, and binder/cgroups/USB backports.
 
+## Camera
+`device/samsung/msm8974-common/camera/hal3on1` provides the HAL3 module (`camera.msm8974`) on top of the HAL1 wrapper (`camera.legacy.msm8974`), so the framework stays HAL3-only and Aperture is used. Video recording is experimental in HAL3on1.
+
 ## Credits
+- `acroreiser` (HAL3on1 adapter)
 - LineageOS & LineageOS-UL (`msm8974` CAF HALs, `sepolicy-legacy`, `dtbtool`)
 - `marcogiannetta-pi` (MSM8974 LineageOS 24 platform & kernel backports)
 - `rINanDO` (`bionic` linker shim/SDK override & legacy kernel patches)
-- `Yanny57` (`klte` LineageOS 24 fixes: `IRadio 1.4`, `mkbootimg --dt`, `tombstoned`, `Camera2`, `olddefconfig`, `avtab`/`rtnetlink`)
+- `Yanny57` (`klte` LineageOS 24 fixes: `IRadio 1.4`, `mkbootimg --dt`, `tombstoned`, `olddefconfig`, `avtab`/`rtnetlink`)
 - `Khalvat-M` (base `klte` / `msm8974-common` / `vendor_samsung` trees)
