@@ -9,7 +9,7 @@
            remote="github" revision="lineage-24.0" />
   <project path="kernel/samsung/msm8974"
            name="samsung-klte/tuned-kernel-msm8974"
-           remote="github" revision="new" />
+           remote="github" revision="lineage-24.0" />
   <project path="vendor/samsung"
            name="samsung-klte/vendor_samsung"
            remote="github" revision="lineage-24.0" />
@@ -42,5 +42,5 @@
   <!-- GCC 16 toolchain for Linux 3.4 kernel -->
   <project path="prebuilts/gcc/linux-x86/arm/gcc16"
            name="samsung-klte/arm-unknown-eabihf"
-           remote="github" revision="main" clone-depth="1" />
+           remote="github" revision="lineage-24.0" clone-depth="1" />
 </manifest>
