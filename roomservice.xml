@@ -43,4 +43,8 @@
   <project path="prebuilts/gcc/linux-x86/arm/gcc16"
            name="samsung-klte/arm-unknown-eabihf"
            remote="github" revision="lineage-24.0" clone-depth="1" />
+
+  <!-- Add microg support -->
+  <project path="vendor/partner_gms" name="lineageos4microg/android_vendor_partner_gms" revision="master" />
+  
 </manifest>
