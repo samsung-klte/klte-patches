@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Samsung Galaxy S5 (klte), LineageOS 20.0 -->
+  <project path="device/samsung/klte" name="samsung-klte/device_samsung_klte" remote="github" revision="lineage-20" />
+  <project path="device/samsung/msm8974-common" name="samsung-klte/device_samsung_msm8974-common" remote="github" revision="lineage-20" />
+  <project path="kernel/samsung/msm8974" name="samsung-klte/tuned-kernel-msm8974" remote="github" revision="lineage-20" />
+  <project path="vendor/samsung" name="samsung-klte/vendor_samsung" remote="github" revision="lineage-20" />
+  <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" remote="github" revision="lineage-20" />
+</manifest>
