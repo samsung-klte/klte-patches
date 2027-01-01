@@ -33,6 +33,7 @@ declare -A REPO_MAP=(
     ["frameworks_native"]="frameworks/native"
     ["frameworks_opt_telephony"]="frameworks/opt/telephony"
     ["hardware_interfaces"]="hardware/interfaces"
+    ["hardware_libhardware"]="hardware/libhardware"
     ["hardware_lineage_compat"]="hardware/lineage/compat"
     ["hardware_qcom-caf_common"]="hardware/qcom-caf/common"
     ["hardware_qcom-caf_msm8974_audio"]="hardware/qcom-caf/msm8974/audio"
