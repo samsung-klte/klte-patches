@@ -12,18 +12,17 @@ Full (non-Go) LineageOS 24.0 build manifest and AOSP platform patchset for Samsu
 
 2. **Install local manifest**:
    ```bash
-   mkdir -p .repo/local_manifests
-   cp /path/to/klte-patches/roomservice.xml .repo/local_manifests/roomservice.xml
+   curl -fsSL --create-dirs -o .repo/local_manifests/roomservice.xml https://raw.githubusercontent.com/samsung-klte/klte-patches/lineage-24.0/roomservice.xml
    ```
 
-3. **Sync sources**:
+3. **Sync sources** (this also fetches these patches into `patches/`):
    ```bash
    repo sync -c --no-clone-bundle --no-tags -j$(nproc)
    ```
 
 4. **Apply platform patches & create MSM8974 CAF symlinks**:
    ```bash
-   /path/to/klte-patches/apply.sh ~/lineage-24
+   patches/apply.sh
    ```
 
 5. **Build**:

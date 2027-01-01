@@ -49,6 +49,6 @@
 
   <!-- Patches -->
   <project path="patches"
-           name="samsung-klte/klte_patches"
+           name="samsung-klte/klte-patches"
            remote="github" revision="lineage-24.0" />
 </manifest>
