@@ -28,8 +28,8 @@ Full (non-Go) LineageOS 24.0 build manifest and AOSP platform patchset for Samsu
 5. **Build**:
    ```bash
    source build/envsetup.sh
-   breakfast klte
-   m bacon
+   lunch lineage_klte-cp2a-userdebug
+   WITH_GMS=true m bacon
    ```
 
 ## Notes
