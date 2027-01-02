@@ -23,7 +23,7 @@ LineageOS 20.0 build manifest for Samsung Galaxy S5 (`klte` / SM-G900F, Qualcomm
 4. **Build**:
    ```bash
    source build/envsetup.sh
-   breakfast klte
+   lunch lineage_klte-userdebug
    WITH_GMS=true m bacon
    ```
 
