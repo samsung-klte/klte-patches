@@ -7,7 +7,7 @@ LineageOS 20.0 build manifest for Samsung Galaxy S5 (`klte` / SM-G900F, Qualcomm
 1. **Initialize LineageOS 20.0 tree**:
    ```bash
    mkdir -p ~/lineage-20 && cd ~/lineage-20
-   repo init -u https://github.com/LineageOS/android.git -b lineage-20.0 --git-lfs
+   repo init -u https://github.com/LOSUL-hacker/android -b lineage-20.0-patchset --git-lfs
    ```
 
 2. **Install local manifest**:
@@ -24,7 +24,7 @@ LineageOS 20.0 build manifest for Samsung Galaxy S5 (`klte` / SM-G900F, Qualcomm
    ```bash
    source build/envsetup.sh
    breakfast klte
-   m bacon
+   WITH_GMS=true m bacon
    ```
 
 ## Notes
